@@ -1,6 +1,6 @@
 import asyncio
 from aiohttp import ClientSession
-from sites import URLS
+from status.sites import URLS
 
 """
 "Ревизорро" (Проверка статус-кодов)
